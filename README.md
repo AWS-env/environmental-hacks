@@ -423,4 +423,4 @@ Built for the **WeMakeDevs × AWS Environmental Hacks** hackathon, with a focus 
 
 [Hackathon](https://www.wemakedevs.org/aws/env) · [Rules](https://www.wemakedevs.org/aws/env/rules) · [AWS Builder Center](https://builder.aws.com)
 
-The project is licensed under [MIT](LICENSE). The linked article and screenshot are credited to MIT News; the illustration shown in the screenshot is credited to iStock, edited by MIT News. Third-party content retains its original rights.
+The project is licensed under [MIT](LICENSE). The linked article and screenshot are credited to MIT News; the illustration shown in the screenshot is credited to iStock, edited by MIT News. Third-party content retains its original rights ©.
