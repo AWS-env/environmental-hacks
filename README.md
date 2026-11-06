@@ -1,5 +1,6 @@
 # Ecoaudit
 
+**demo video:** [view Ecoaudit](https://www.youtube.com/watch?v=YWgCT_omVGM)
 **Live deployed app:** [Open Ecoaudit](https://main.dz3ac51z9uzpr.amplifyapp.com/)
 
 [![MIT News: Explained — Generative AI’s environmental impact](docs/images/mit-generative-ai-environmental-impact.png)](https://news.mit.edu/2025/explained-generative-ai-environmental-impact-0117)
