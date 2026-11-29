@@ -7,9 +7,9 @@ import FooterHands from "./FooterHands";
 
 export default function LandingFooter() {
   return (
-    <footer className="relative overflow-hidden border-t border-line/60 bg-page pt-16">
+    <footer className="relative z-10 overflow-hidden bg-transparent pt-10">
       <div className="mx-auto max-w-7xl space-y-12 px-6">
-        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-12 border-b border-line">
+        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-line/60 dark:border-white/10">
           <div>
             <div className="flex items-center gap-3 mb-2">
               <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-emerald-400 to-teal-600 shadow-md">
@@ -18,7 +18,7 @@ export default function LandingFooter() {
                 </svg>
               </div>
               <span className="font-bold text-lg tracking-tight text-ink">EcoAudit</span>
-              <span className="rounded-full bg-accent-soft px-2.5 py-0.5 text-[11px] font-semibold text-accent-strong border border-accent-line">
+              <span className="rounded-full bg-accent-soft px-2.5 py-0.5 text-[11px] font-semibold text-accent-strong border border-accent-line backdrop-blur-sm">
                 eu-north-1 (Stockholm)
               </span>
             </div>
@@ -33,7 +33,7 @@ export default function LandingFooter() {
                 href="https://github.com/AWS-env/environmental-hacks"
                 target="_blank"
                 rel="noreferrer"
-                className="rounded-lg border border-line bg-surface-2 px-4 py-2 text-xs font-semibold text-ink hover:bg-surface-3 transition-colors"
+                className="rounded-lg border border-line bg-[#f7f4ea]/72 px-4 py-2 text-xs font-semibold text-ink backdrop-blur-md hover:bg-[#fbf9f2]/90 dark:border-white/14 dark:bg-[#0e1920]/74 dark:hover:border-[#dcbf84]/40 dark:hover:bg-[#14242c]/88 transition-colors"
               >
                 <RollText>GitHub Repository</RollText>
               </a>

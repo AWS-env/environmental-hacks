@@ -12,6 +12,20 @@ export interface CloudPiece {
   pixelHeight: number;
 }
 
+export interface ScrollCloudPiece {
+  name: string;
+  side: "left" | "right";
+  anchor: "top" | "bottom";
+  /** Vertical anchor along the light-mode scroll canvas (% of container height). */
+  topPct: number;
+  /** Reference width on desktop in viewport-width percentage. */
+  widthVw: number;
+  /** Subtle vertical scroll parallax factor. */
+  parallax: number;
+  width: number;
+  pixelHeight: number;
+}
+
 export const CLOUD_PIECES: CloudPiece[] = [
   {
     "name": "left-top",
@@ -48,5 +62,88 @@ export const CLOUD_PIECES: CloudPiece[] = [
     "height": 50,
     "width": 440,
     "pixelHeight": 450
+  }
+];
+
+export const SCROLL_CLOUD_PIECES: ScrollCloudPiece[] = [
+  {
+    "name": "scroll-left-1",
+    "side": "left",
+    "anchor": "top",
+    "topPct": 0.5,
+    "widthVw": 30,
+    "parallax": -0.05,
+    "width": 498,
+    "pixelHeight": 612
+  },
+  {
+    "name": "scroll-right-1",
+    "side": "right",
+    "anchor": "top",
+    "topPct": 2,
+    "widthVw": 31,
+    "parallax": -0.07,
+    "width": 494,
+    "pixelHeight": 678
+  },
+  {
+    "name": "scroll-left-2",
+    "side": "left",
+    "anchor": "top",
+    "topPct": 21,
+    "widthVw": 25,
+    "parallax": -0.05,
+    "width": 372,
+    "pixelHeight": 624
+  },
+  {
+    "name": "scroll-right-2",
+    "side": "right",
+    "anchor": "top",
+    "topPct": 24,
+    "widthVw": 26,
+    "parallax": -0.06,
+    "width": 404,
+    "pixelHeight": 654
+  },
+  {
+    "name": "scroll-left-3",
+    "side": "left",
+    "anchor": "top",
+    "topPct": 45,
+    "widthVw": 28,
+    "parallax": -0.05,
+    "width": 480,
+    "pixelHeight": 648
+  },
+  {
+    "name": "scroll-right-3",
+    "side": "right",
+    "anchor": "top",
+    "topPct": 42,
+    "widthVw": 29,
+    "parallax": -0.07,
+    "width": 464,
+    "pixelHeight": 666
+  },
+  {
+    "name": "scroll-left-bottom",
+    "side": "left",
+    "anchor": "top",
+    "topPct": 68,
+    "widthVw": 40,
+    "parallax": -0.04,
+    "width": 678,
+    "pixelHeight": 648
+  },
+  {
+    "name": "scroll-right-bottom",
+    "side": "right",
+    "anchor": "top",
+    "topPct": 66,
+    "widthVw": 42,
+    "parallax": -0.05,
+    "width": 686,
+    "pixelHeight": 666
   }
 ];
