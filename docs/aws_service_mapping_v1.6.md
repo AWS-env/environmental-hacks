@@ -4,7 +4,7 @@
 
 ## 1. Purpose
 
-Map every one of the 251 taxonomy rows to the AWS service/detector that produces its evidence, under the hackathon constraints: **one shared AWS Free Plan account** ($200 credits, no Organizations), **4 owner identities** (Owner A/B/C/D), namespaced resources, Owner-D hub. No row is mapped without a rule (R1-R20) and an AWS official source.
+Map every one of the 251 taxonomy rows to the AWS service/detector that produces its evidence, using **one shared AWS Free Plan account** ($200 credits, no Organizations), **4 owner identities** (Owner A/B/C/D), namespaced resources, and the Owner-D hub. No row is mapped without a rule (R1-R20) and an AWS official source.
 
 ## 2. Architecture (single account, 4 owners)
 
@@ -126,7 +126,7 @@ Avoid on Free Plan: NAT Gateway, ALB, always-on RDS/Aurora, OpenSearch (paid, no
 | Amazon Bedrock | Optional narrative summaries (not required) | D | Paid-plan exclusive risk (OQ-10); use templates |
 | AWS CloudTrail | Audit scanner actions in shared account | D | First trail free |
 | Amazon Amplify Hosting | Dashboard hosting alternative to S3+CloudFront (Next.js/SPA) | D | Verify on Free Plan (OQ-11); Route 53 skipped (cost) |
-| Amazon OpenSearch Service | Deferred: full-text finding search not needed for MVP | D | Deferred - paid, no always-free tier; verify pricing; revisit post-hackathon |
+| Amazon OpenSearch Service | Deferred: full-text finding search not needed for MVP | D | Paid, no always-free tier; verify pricing before adoption |
 | Amazon Aurora (RDS) | Deferred: DynamoDB covers findings + catalog; avoids duplication | D | Deferred - credit burn if always-on; not deployed |
 | AWS Verified Permissions (Cedar) | Deferred: IAM namespacing covers owner isolation for MVP | D | Deferred - eligibility/pricing not assumed; Cedar usable locally (free) |
 | AWS App Runner | Optional alt engine host / PR previews | A/C | Optional - no always-free tier (verify); skip MVP |
@@ -153,7 +153,7 @@ Capability map as adopted, with the four scope/budget corrections applied (no un
 | Object store | S3 | Uploaded repos/artifacts/reports/catalog | Core | Prefer Git read-only connection over repo upload where possible |
 | Findings store | DynamoDB | Runs + findings (fast, serverless) | Core | Always-free 25 GB |
 | Catalog / relational | DynamoDB (+ S3) | Taxonomy catalog + finding lookup | Core | Aurora rejected: duplication + credit burn |
-| Search | DynamoDB GSIs (+ S3/Athena later) | Finding lookup for MVP | Core | OpenSearch rejected: paid, no always-free, tens of $/mo risk; defer post-hackathon |
+| Search | DynamoDB GSIs (+ S3/Athena later) | Finding lookup for MVP | Core | OpenSearch deferred because it has no always-free tier and would add ongoing costs |
 | LLM detection + summary | Bedrock (optional) | LLM-* layer detection + report summarization | Core (optional) | Token cap + template fallback; eligibility not assumed (OQ-10/OQ-11) |
 | Auth + policy | Cognito + IAM | User auth + per-owner isolation | Core | Cedar/Verified Permissions deferred (eligibility not assumed); IAM namespacing for MVP |
 | Observability | CloudWatch (+ X-Ray) | Logs/metrics/dashboards; dogfoods the OBS-* layer | Core | Cap log retention 3-7 days; verify X-Ray (OQ-11) |

@@ -9,7 +9,7 @@
 | D5 | Engine for new rules: TypeScript + tree-sitter (extend the existing 7 detectors) | One codebase + contract; arm64 grammar builds on Lambda still to be verified in P3 | Confirmed ("your pick") |
 | D6 | Fix existing detectors first (#303, #290, C3.3 severity) | Known defects in built checks | Confirmed ("fix it") |
 | D7 | Move C9 to "needs discussion" | Its detection signals are runtime-based | Confirmed ("ok") |
-| D8 | AWS-first = use AWS resources wherever the hackathon requires or they genuinely fit; not decoration | Hackathon requirement | Confirmed |
+| D8 | Use AWS resources where they support the implementation | Choose services that fit the detector and deployment requirements | Confirmed |
 
 | D9 | Gate 2 signed off. Rows marked "(proposed)" in `owner-a-research.md` are revisited at implementation (P4) | Owner chose to revisit at implementation | Confirmed |
 

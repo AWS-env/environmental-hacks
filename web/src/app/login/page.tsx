@@ -72,9 +72,6 @@ export default function LoginPage() {
               </svg>
             </div>
             <span className="text-xl font-bold tracking-tight text-ink">EcoAudit</span>
-            <span className="hidden rounded-full border border-accent-line bg-accent-soft px-2.5 py-1 text-xs font-medium text-accent-strong sm:inline">
-              AWS Environmental Hacks
-            </span>
           </Link>
 
           <h1 className="text-[34px] font-normal leading-tight tracking-tight text-ink">Welcome back</h1>

@@ -420,8 +420,6 @@ AWS work follows [the agent workflow](docs/AWS_AGENT_WORKFLOW.md): verify author
 
 ## Project and license
 
-Built for the **WeMakeDevs × AWS Environmental Hacks** hackathon, with a focus on avoidable software compute waste.
-
-[Hackathon](https://www.wemakedevs.org/aws/env) · [Rules](https://www.wemakedevs.org/aws/env/rules) · [AWS Builder Center](https://builder.aws.com)
+[AWS Builder Center](https://builder.aws.com)
 
 The project is licensed under [MIT](LICENSE). The linked article and screenshot are credited to MIT News; the illustration shown in the screenshot is credited to iStock, edited by MIT News. Third-party content retains its original rights ©.
