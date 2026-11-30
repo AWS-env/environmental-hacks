@@ -48,15 +48,6 @@ body:
         - data
         - ui/ux
         - docs
-  - type: dropdown
-    id: track
-    attributes:
-      label: Hackathon track
-      options:
-        - Air
-        - Heat and Water
-        - Waste and Energy
-        - Not track-specific
   - type: textarea
     id: alternatives
     attributes:

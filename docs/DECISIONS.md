@@ -8,12 +8,12 @@ linked issue.
 
 | ID | Decision | Status | Issue |
 | --- | --- | --- | --- |
-| ADR-000 | Project idea, track, and stack | Proposed | #4 |
+| ADR-000 | Project idea and stack | Proposed | #4 |
 | ADR-001 | Repository governance and workflow | Accepted | — |
 
 ---
 
-## ADR-000: Project idea, track, and stack
+## ADR-000: Project idea and stack
 
 - **Status:** Proposed (not decided)
 - **Issue:** #4
@@ -21,24 +21,19 @@ linked issue.
 
 ### Context
 
-We are building for WeMakeDevs × AWS **Environmental Hacks** (Bharat Builds Tour, stop 2).
-Four days, teams of 1–4, judged on idea & impact, use of AWS, design, execution, and a
-3-minute demo. Prizes require at least one AWS open-source tool or an AWS deployment.
-
-We have not yet chosen the problem, the track, or the stack. This ADR records the options
-so the decision can be made quickly and written down.
+This ADR records the candidate problems and AWS stack options for the project.
 
 ### Decision drivers
 
-- **Demoable in 4 days** — one working feature beats five half-built ones.
-- **Real, local impact** — a small problem solved well scores higher.
+- **Working prototype** — prioritize a feature the team can demonstrate end to end.
+- **Real, local impact** — address a specific problem for users.
 - **AWS story is visible** — the demo video must show where AWS fits.
 - **Data availability** — public, documented, and ideally already on AWS.
 - **Team fit** — matches our strongest skills.
 
-### Options — track and problem
+### Options — candidate problems
 
-| Track | Candidate problems | Data sources |
+| Problem area | Candidate problems | Data sources |
 | --- | --- | --- |
 | **Air** | AQI + exposure planner; school "move PE indoors?" alert; stubble-burning warnings | CPCB AQI, OpenAQ, NASA FIRMS, data.gov.in |
 | **Heat & Water** | Monsoon commute flooding reporter; housing-society water-tanker predictor; groundwater dashboard | IMD, India WRIS, data.gov.in |
@@ -54,7 +49,7 @@ so the decision can be made quickly and written down.
 
 ### Evaluation criteria
 
-1. Can we ship a working demo by Sunday?
+1. Can we demonstrate the core workflow end to end?
 2. Does it fix a problem we can describe in one sentence?
 3. Is the AWS usage meaningful and visible in the video?
 4. Is the data reliable and fresh enough to promise in a demo?
@@ -62,7 +57,7 @@ so the decision can be made quickly and written down.
 
 ### Open questions
 
-- [ ] Which track and problem?
+- [ ] Which problem should the project address?
 - [ ] Which stack option?
 - [ ] Which single AWS service anchors the demo?
 - [ ] Who owns frontend / backend / infra / demo video?

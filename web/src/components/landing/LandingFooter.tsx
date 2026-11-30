@@ -23,7 +23,7 @@ export default function LandingFooter() {
               </span>
             </div>
             <p className="text-xs text-ink-3 max-w-md">
-              A Read-Only Software Sustainability & Compute Waste Auditor for AWS Environmental Hacks.
+              A read-only software sustainability auditor that helps developers find avoidable compute waste.
             </p>
           </div>
 
