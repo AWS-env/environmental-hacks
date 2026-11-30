@@ -137,8 +137,6 @@ void main() {
 `;
 
 export const particlesFragment = /* glsl */ `
-uniform float uCover;
-
 varying vec3 vColor;
 varying float vAlpha;
 
@@ -149,10 +147,7 @@ void main() {
   float a = smoothstep(0.5, 0.0, d);
   a *= a * vAlpha;
   vec4 color = linearToOutputTexel(vec4(vColor, 1.0));
-  // Premultiplied, with uCover deciding how much the sprite hides what is behind it:
-  // 0 is pure additive light (rgb adds, alpha untouched), which glows over black
-  // and the night page; 1 is ordinary paint, which keeps gold motes gold on the
-  // day sky, where added light would wash out to white.
-  gl_FragColor = vec4(color.rgb * a, a * uCover);
+  // Write opacity so particles composite over the page after the reveal clears.
+  gl_FragColor = vec4(color.rgb * a, a);
 }
 `;

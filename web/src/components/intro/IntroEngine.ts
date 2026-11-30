@@ -82,12 +82,10 @@ interface Look {
   paintRim: boolean;
   /** Extra size for drifting motes (painted motes need more body than glowing ones to read). */
   moteScale: number;
-  /** Particle opacity once the page is revealed: 0 adds light, 1 paints over (see the particle shader). */
-  moteCover: number;
 }
 
 const LOOKS: Record<Theme, Look> = {
-  // Night: fireflies, light added to the dark page.
+  // Night: warm fireflies over the dark page.
   dark: {
     exposure: 1.4,
     haze: new Color(0, 0, 0),
@@ -101,7 +99,6 @@ const LOOKS: Record<Theme, Look> = {
     wash: WASH,
     paintRim: false,
     moteScale: 1,
-    moteCover: 0,
   },
   // Day: the motes are painted gold over the sky, a little larger to read on it, and an airy
   // warm haze lightens the tree like distance does outdoors.
@@ -119,7 +116,6 @@ const LOOKS: Record<Theme, Look> = {
     wash: new Color().setStyle("#0d7a5a", LinearSRGBColorSpace),
     paintRim: true,
     moteScale: 1.7,
-    moteCover: 1,
   },
 };
 
@@ -352,11 +348,10 @@ export class IntroEngine {
         uTreeGain: { value: this.look.treeGain },
         uMoteColor: { value: this.look.moteColor },
         uMoteScale: { value: 1 },
-        uCover: { value: 0 },
       },
       transparent: true,
       depthWrite: false,
-      // Premultiplied "over"; the shader's uCover turns it into pure additive light at 0.
+      // Premultiplied alpha matches the shader output and the transparent canvas.
       blending: CustomBlending,
       blendEquation: AddEquation,
       blendSrc: OneFactor,
@@ -475,7 +470,6 @@ export class IntroEngine {
       u.uMoteScale.value = this.look.moteScale;
       u.uCoolColor.value = this.look.coolColor;
       u.uTreeGain.value = this.look.treeGain;
-      u.uCover.value = this.look.moteCover;
     }
     if (this.tree) {
       this.fade.value = f.solid;
