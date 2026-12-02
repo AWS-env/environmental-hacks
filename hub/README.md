@@ -154,7 +154,7 @@ Client CI uploads artifacts such as profiler output, test timings, coverage and 
 2. `owner-d-artifact-presign` checks the token:
    - its signature against GitHub's JWKS, with RS256 only;
    - its issuer, audience and expiry;
-   - its `repository`, which must match `AllowedRepositories` (default `AWS-env/*`).
+   - its `repository`, which must match `AllowedRepositories` (default `VertexFold/*`).
 3. It returns one presigned POST per name. Each is valid for 15 minutes and is pinned to one exact key and
    to the `MaxArtifactMiB` size limit (default 25). The keys come from the token's claims, never from the
    body: `uploads/github%3A<owner>%2F<repo>/<sha>/<run_id>-<run_attempt>/<name>`.

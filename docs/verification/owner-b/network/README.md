@@ -54,17 +54,17 @@ Fork head branches are published with upstream base mirrors for issue-specific d
 
 | Check | Issue | Upstream PR |
 | --- | --- | --- |
-| NET-01 | #213 | [#419](https://github.com/AWS-env/environmental-hacks/pull/419) |
-| NET-02 | #214 | [#421](https://github.com/AWS-env/environmental-hacks/pull/421) |
-| NET-03 | #215 | [#422](https://github.com/AWS-env/environmental-hacks/pull/422) |
-| NET-04 | #216 | [#423](https://github.com/AWS-env/environmental-hacks/pull/423) |
-| NET-05 | #217 | [#424](https://github.com/AWS-env/environmental-hacks/pull/424) |
-| NET-06 | #218 | [#425](https://github.com/AWS-env/environmental-hacks/pull/425) |
-| NET-07 | #219 | [#426](https://github.com/AWS-env/environmental-hacks/pull/426) |
-| NET-08 | #220 | [#427](https://github.com/AWS-env/environmental-hacks/pull/427) |
-| NET-09 | #221 | [#429](https://github.com/AWS-env/environmental-hacks/pull/429) |
-| NET-10 | #222 | [#430](https://github.com/AWS-env/environmental-hacks/pull/430) |
-| NET-11 | #223 | [#431](https://github.com/AWS-env/environmental-hacks/pull/431) |
-| NET-12 | #224 | [#420](https://github.com/AWS-env/environmental-hacks/pull/420) |
+| NET-01 | #213 | [#419](https://github.com/VertexFold/Ecoaudit/pull/419) |
+| NET-02 | #214 | [#421](https://github.com/VertexFold/Ecoaudit/pull/421) |
+| NET-03 | #215 | [#422](https://github.com/VertexFold/Ecoaudit/pull/422) |
+| NET-04 | #216 | [#423](https://github.com/VertexFold/Ecoaudit/pull/423) |
+| NET-05 | #217 | [#424](https://github.com/VertexFold/Ecoaudit/pull/424) |
+| NET-06 | #218 | [#425](https://github.com/VertexFold/Ecoaudit/pull/425) |
+| NET-07 | #219 | [#426](https://github.com/VertexFold/Ecoaudit/pull/426) |
+| NET-08 | #220 | [#427](https://github.com/VertexFold/Ecoaudit/pull/427) |
+| NET-09 | #221 | [#429](https://github.com/VertexFold/Ecoaudit/pull/429) |
+| NET-10 | #222 | [#430](https://github.com/VertexFold/Ecoaudit/pull/430) |
+| NET-11 | #223 | [#431](https://github.com/VertexFold/Ecoaudit/pull/431) |
+| NET-12 | #224 | [#420](https://github.com/VertexFold/Ecoaudit/pull/420) |
 
 All twelve corrected issue heads passed GitHub Linux branch builds during publication. NET-01 also passed upstream PR metadata/build checks. The foundation moves scanner integration tests after `npm ci`; their registration assertion discovers implemented modules so every incremental branch is testable. Dependent PRs remain drafts pending rebase/retarget and fresh main-base checks after predecessor squash merges. GitHub records current status; no independent approval or merge is claimed.
