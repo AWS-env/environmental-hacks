@@ -25,7 +25,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
       # install your own dependencies here (pip install -r requirements.txt, npm ci, ...)
-      - uses: AWS-env/environmental-hacks/.github/actions/owner-c-profile-upload@main
+      - uses: VertexFold/Ecoaudit/.github/actions/owner-c-profile-upload@main
         with:
           artifacts: speedscope,memray_stats,lighthouse,cpuprofile,heapprofile,ci_history
           python-args: -m pytest tests/        # what to run after `python`, or a script: app.py

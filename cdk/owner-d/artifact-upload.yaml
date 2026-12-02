@@ -38,7 +38,7 @@ Parameters:
     Description: The `aud` that callers request for their GitHub Actions OIDC token.
   AllowedRepositories:
     Type: String
-    Default: AWS-env/*
+    Default: VertexFold/*
     AllowedPattern: "[A-Za-z0-9._/*, -]{1,2000}"
     Description: >-
       Comma-separated GitHub repositories allowed to upload: `owner/repo`, or `owner/*` for all of an owner's

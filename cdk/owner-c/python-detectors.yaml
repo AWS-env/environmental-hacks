@@ -45,7 +45,7 @@ Parameters:
       so set "false" when another stack or a hand-made provider already exists.
   ClientRepoSubs:
     Type: CommaDelimitedList
-    Default: "repo:AWS-env@340005856/environmental-hacks@1409417988:*"
+    Default: "repo:VertexFold@340005856/Ecoaudit@1409417988:*"
     Description: >-
       GitHub OIDC `sub` patterns allowed to assume the client upload role. GitHub identifies repositories by an
       immutable subject: read it with `gh api repos/<owner>/<repo>/actions/oidc/customization/sub` and add

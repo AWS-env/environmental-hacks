@@ -30,7 +30,7 @@ export default function LandingFooter() {
           <div className="flex flex-wrap items-center gap-4">
             <Magnetic>
               <a
-                href="https://github.com/AWS-env/environmental-hacks"
+                href="https://github.com/VertexFold/Ecoaudit"
                 target="_blank"
                 rel="noreferrer"
                 className="rounded-lg border border-line bg-[#f7f4ea]/72 px-4 py-2 text-xs font-semibold text-ink backdrop-blur-md hover:bg-[#fbf9f2]/90 dark:border-white/14 dark:bg-[#0e1920]/74 dark:hover:border-[#dcbf84]/40 dark:hover:bg-[#14242c]/88 transition-colors"

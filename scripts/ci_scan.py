@@ -193,7 +193,7 @@ def run(api_url: str, repo_url: str, hub_url: str, report_path: Path, summary_pa
 
 
 def main(argv=None) -> int:
-    this_repo = os.environ.get("GITHUB_REPOSITORY", "AWS-env/environmental-hacks")
+    this_repo = os.environ.get("GITHUB_REPOSITORY", "VertexFold/Ecoaudit")
     default_repo = f"{os.environ.get('GITHUB_SERVER_URL', 'https://github.com')}/{this_repo}"
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--api-url", default=os.environ.get("SCAN_API_URL", ""))

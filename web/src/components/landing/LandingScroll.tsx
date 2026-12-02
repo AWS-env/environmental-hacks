@@ -559,7 +559,7 @@ export default function LandingScroll() {
           >
             <span>Ecoaudit / Software sustainability</span>
             <a
-              href="https://github.com/AWS-env/environmental-hacks"
+              href="https://github.com/VertexFold/Ecoaudit"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-1.5 transition-colors hover:text-[#16231e] dark:hover:text-[#f3f2ec]"

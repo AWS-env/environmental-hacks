@@ -85,4 +85,4 @@ jobs:
           lighthouse-url: http://localhost:8765/index.html
           # ci_history must be collected for the repository the upload is filed under (the parser checks), so this
           # test files under the real repository id.
-          repository-id: github:AWS-env/environmental-hacks
+          repository-id: github:${{ github.repository }}

@@ -21,7 +21,7 @@ export default function HomePage() {
     { name: "fastapi/full-stack-fastapi-template", url: "https://github.com/fastapi/full-stack-fastapi-template" },
     { name: "simonw/llm", url: "https://github.com/simonw/llm" },
     { name: "pallets/flask", url: "https://github.com/pallets/flask" },
-    { name: "AWS-env/environmental-hacks", url: "https://github.com/AWS-env/environmental-hacks" },
+    { name: "VertexFold/Ecoaudit", url: "https://github.com/VertexFold/Ecoaudit" },
   ];
 
   const startAnalysis = (urlToAnalyze?: string) => {
